@@ -730,6 +730,14 @@ footer a {
   border-bottom: 1px solid #55554f;
 }
 
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 16px;
+}
+
 footer span:last-child {
   justify-self: end;
 }
@@ -908,8 +916,13 @@ footer span:last-child {
   }
 
   footer {
-    grid-template-columns: 1fr auto;
-    padding: 0 16px;
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 12px 16px;
+  }
+
+  .footer-links {
+    justify-content: flex-start;
   }
 
   footer span:last-child {

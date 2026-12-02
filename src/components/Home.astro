@@ -9,6 +9,7 @@ interface Props {
 }
 
 const { lang, copy } = Astro.props
+const linkAi = lang === 'zh' ? 'https://www.linkai.work' : 'https://www.linkai.work/en'
 const initialOutput = buildSeedScript({
   api: 'https://api.openai.com/v1/chat/completions',
   model: '',
@@ -170,7 +171,11 @@ const initialOutput = buildSeedScript({
 
   <footer>
     <span>{copy.footer.note}</span>
-    <a href="https://github.com/glink25/Seed" rel="noreferrer">{copy.footer.source} ↗</a>
+    <nav class="footer-links" aria-label={copy.footer.links}>
+      <a href="https://github.com/glink25/Seed" rel="noreferrer">{copy.footer.source} ↗</a>
+      <a href={`${linkAi}/seed`}>{copy.footer.about} ↗</a>
+      <a href={lang === 'zh' ? `${linkAi}/` : linkAi}>Link AI ↗</a>
+    </nav>
     <span>2026—∞</span>
   </footer>
 </BaseLayout>

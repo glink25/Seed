@@ -88,6 +88,8 @@ export const translations = {
     footer: {
       note: 'SEED / OPEN EXPERIMENT',
       source: 'SOURCE',
+      links: '项目链接',
+      about: '了解 SEED',
     },
   },
   en: {
@@ -174,6 +176,8 @@ Goal:
     footer: {
       note: 'SEED / OPEN EXPERIMENT',
       source: 'SOURCE',
+      links: 'Project links',
+      about: 'About SEED',
     },
   },
 } as const

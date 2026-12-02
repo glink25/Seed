@@ -6,7 +6,7 @@ English | [中文](./README.zh-CN.md)
 
 Let an Agent emerge on its own from the smallest possible loop.
 
-[SEED thesis](./docs/SEED.md)
+[Project overview on Link AI](https://www.linkai.work/en/seed) · [SEED thesis](./docs/SEED.md)
 
 ## Quick start with SEED Agent
 
