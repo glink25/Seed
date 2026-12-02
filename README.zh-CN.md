@@ -6,7 +6,7 @@
 
 从最小循环中，让 Agent 自行出现。
 
-[SEED 理念](./docs/SEED.zh-CN.md)
+[在 Link AI 了解 SEED](https://www.linkai.work/seed) · [SEED 理念](./docs/SEED.zh-CN.md)
 
 ## 快速开始使用SEED Agent
 
